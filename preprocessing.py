@@ -6,7 +6,10 @@ custom_fillers = {
     "hi",
     "hey",
     "hii",
-    "yo"
+    "yo",
+    "i",
+    "am",
+    "name"
 }
 
 #words that should NEVER be corrected
